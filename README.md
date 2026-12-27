@@ -38,22 +38,22 @@ Total: **40,993** lines of code across **1090** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 242 · **Forks**: 61 · **Open issues**: 260 · **Contributors**: 18
+- **Stars**: 242 · **Forks**: 62 · **Open issues**: 260 · **Contributors**: 18
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 30 · **Open PRs**: 5 · **Closed issues**: 108 · **Open issues**: 152 · **Commits**: 2735
+- **Releases**: 18 · **Merged PRs**: 30 · **Open PRs**: 6 · **Closed issues**: 108 · **Open issues**: 152 · **Commits**: 2735
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 1 | 0 | 0 | 0 | 9 |
-| last60d | 2026-10-27 | 0 | 2 | 0 | 0 | 0 | 26 |
-| 90d | 2026-09-27 | 0 | 2 | 0 | 0 | 0 | 39 |
-| last180d | 2026-06-29 | 1 | 2 | 0 | 0 | 0 | 75 |
-| 360d | 2025-12-31 | 1 | 2 | 0 | 0 | 1 | 158 |
-| last720d | 2025-01-05 | 1 | 5 | 0 | 0 | 3 | 246 |
+| 30d | 2026-11-27 | 0 | 1 | 1 | 0 | 0 | 9 |
+| last60d | 2026-10-28 | 0 | 2 | 1 | 0 | 0 | 25 |
+| 90d | 2026-09-28 | 0 | 2 | 1 | 0 | 0 | 39 |
+| last180d | 2026-06-30 | 1 | 2 | 1 | 0 | 0 | 75 |
+| 360d | 2026-01-01 | 1 | 2 | 1 | 0 | 1 | 158 |
+| last720d | 2025-01-06 | 1 | 5 | 1 | 0 | 3 | 246 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for bpipe lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:51:18Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:42:06Z._
