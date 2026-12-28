@@ -14,14 +14,14 @@ x install bpipe
 
 ## Code insight
 
-Total: **40,993** lines of code across **1090** files in the top 5 languages.
+Total: **42,121** lines of code across **1097** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Groovy | 35,179 | 12,718 | 9,882 | 550 |
-| Sh | 3,357 | 564 | 1,703 | 503 |
-| Bash | 935 | 369 | 204 | 4 |
-| Html | 792 | 0 | 353 | 9 |
+| Groovy | 36,295 | 13,064 | 10,040 | 556 |
+| Sh | 3,450 | 584 | 1,733 | 505 |
+| Bash | 933 | 369 | 203 | 4 |
+| Html | 713 | 0 | 291 | 8 |
 | Java | 596 | 662 | 235 | 24 |
 
 ## Source
@@ -33,7 +33,7 @@ Total: **40,993** lines of code across **1090** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.9.14` (2026-08-16)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-28
 - **Assets in release**: 2
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **40,993** lines of code across **1090** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 30 · **Open PRs**: 6 · **Closed issues**: 108 · **Open issues**: 152 · **Commits**: 2735
+- **Releases**: 18 · **Merged PRs**: 30 · **Open PRs**: 6 · **Closed issues**: 108 · **Open issues**: 152 · **Commits**: 2747
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 1 | 1 | 0 | 0 | 9 |
-| last60d | 2026-10-28 | 0 | 2 | 1 | 0 | 0 | 25 |
-| 90d | 2026-09-28 | 0 | 2 | 1 | 0 | 0 | 39 |
-| last180d | 2026-06-30 | 1 | 2 | 1 | 0 | 0 | 75 |
-| 360d | 2026-01-01 | 1 | 2 | 1 | 0 | 1 | 158 |
-| last720d | 2025-01-06 | 1 | 5 | 1 | 0 | 3 | 246 |
+| 30d | 2026-11-28 | 0 | 1 | 1 | 0 | 0 | 19 |
+| last60d | 2026-10-29 | 0 | 2 | 1 | 0 | 0 | 35 |
+| 90d | 2026-09-29 | 0 | 2 | 1 | 0 | 0 | 49 |
+| last180d | 2026-07-01 | 1 | 2 | 1 | 0 | 0 | 85 |
+| 360d | 2026-01-02 | 1 | 2 | 1 | 0 | 1 | 168 |
+| last720d | 2025-01-07 | 1 | 5 | 1 | 0 | 3 | 258 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for bpipe lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:42:06Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:22:14Z._
