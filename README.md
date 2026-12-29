@@ -14,11 +14,11 @@ x install bpipe
 
 ## Code insight
 
-Total: **42,121** lines of code across **1097** files in the top 5 languages.
+Total: **42,122** lines of code across **1097** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Groovy | 36,295 | 13,064 | 10,040 | 556 |
+| Groovy | 36,297 | 13,067 | 10,040 | 556 |
 | Sh | 3,450 | 584 | 1,733 | 505 |
 | Bash | 933 | 369 | 203 | 4 |
 | Html | 713 | 0 | 291 | 8 |
@@ -33,7 +33,7 @@ Total: **42,121** lines of code across **1097** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.9.14` (2026-08-16)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-29
 - **Assets in release**: 2
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **42,121** lines of code across **1097** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 30 · **Open PRs**: 6 · **Closed issues**: 108 · **Open issues**: 152 · **Commits**: 2747
+- **Releases**: 18 · **Merged PRs**: 30 · **Open PRs**: 6 · **Closed issues**: 108 · **Open issues**: 152 · **Commits**: 2749
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 1 | 1 | 0 | 0 | 19 |
-| last60d | 2026-10-29 | 0 | 2 | 1 | 0 | 0 | 35 |
-| 90d | 2026-09-29 | 0 | 2 | 1 | 0 | 0 | 49 |
-| last180d | 2026-07-01 | 1 | 2 | 1 | 0 | 0 | 85 |
-| 360d | 2026-01-02 | 1 | 2 | 1 | 0 | 1 | 168 |
-| last720d | 2025-01-07 | 1 | 5 | 1 | 0 | 3 | 258 |
+| 30d | 2026-11-29 | 0 | 1 | 1 | 0 | 0 | 21 |
+| last60d | 2026-10-30 | 0 | 2 | 1 | 0 | 0 | 37 |
+| 90d | 2026-09-30 | 0 | 2 | 1 | 0 | 0 | 51 |
+| last180d | 2026-07-02 | 1 | 2 | 1 | 0 | 0 | 87 |
+| 360d | 2026-01-03 | 1 | 2 | 1 | 0 | 1 | 170 |
+| last720d | 2025-01-08 | 1 | 5 | 1 | 0 | 3 | 260 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for bpipe lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:22:14Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:15:52Z._
