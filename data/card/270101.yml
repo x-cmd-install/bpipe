@@ -1,0 +1,159 @@
+about:
+  description: "Bpipe - a tool for running and managing bioinformatics pipelines"
+  license: NOASSERTION
+  homepage: http://docs.bpipe.org/
+  head: 3695d90
+  archived: false
+  latestVersion: "0.9.14"
+  latestRelease: "0.9.14"
+  latestPrerelease: "0.9.9_beta_1"
+  collectedAt: 2027-01-01T06:49:00Z
+timeline:
+  created: 2014-10-20
+  lastCommit: 2027-01-01
+  lastVersion: 2026-08-16
+  lastRelease: 2026-08-16
+  lastPrerelease: 2015-08-24
+popularity:
+  star: 242
+  watcher: 14
+  fork: 62
+  release: 18
+  contributor: 18
+  pullRequest: 43
+  issue: 260
+language:
+  Groovy: 2061869
+  Shell: 212923
+  HTML: 49305
+  Java: 48310
+  Roff: 3
+totalBytes: 2372410
+recent:
+  last30d:
+    since: 2026-12-02
+    release: 0
+    mergedPR: 1
+    openPR: 2
+    closedIssue: 0
+    openIssue: 0
+    commit: 23
+  last60d:
+    since: 2026-11-02
+    release: 0
+    mergedPR: 2
+    openPR: 2
+    closedIssue: 0
+    openIssue: 0
+    commit: 39
+  last90d:
+    since: 2026-10-03
+    release: 0
+    mergedPR: 2
+    openPR: 2
+    closedIssue: 0
+    openIssue: 0
+    commit: 53
+  last180d:
+    since: 2026-07-05
+    release: 1
+    mergedPR: 2
+    openPR: 2
+    closedIssue: 0
+    openIssue: 0
+    commit: 89
+  last360d:
+    since: 2026-01-06
+    release: 1
+    mergedPR: 2
+    openPR: 2
+    closedIssue: 0
+    openIssue: 1
+    commit: 172
+  last720d:
+    since: 2025-01-11
+    release: 1
+    mergedPR: 5
+    openPR: 2
+    closedIssue: 0
+    openIssue: 3
+    commit: 262
+total:
+  release: 18
+  mergedPR: 30
+  openPR: 7
+  closedIssue: 108
+  openIssue: 152
+  commit: 2751
+---
+path: /home/runner/.x-repo/github.com/ssadedin/bpipe
+collectedAt: 2027-01-01T06:49:05Z
+loc:
+  Groovy:
+    code: 36422
+    comments: 13121
+    blanks: 10061
+    files: 558
+  Sh:
+    code: 3466
+    comments: 588
+    blanks: 1742
+    files: 507
+  Bash:
+    code: 933
+    comments: 369
+    blanks: 203
+    files: 4
+  Html:
+    code: 713
+    comments: 0
+    blanks: 291
+    files: 8
+  Java:
+    code: 596
+    comments: 662
+    blanks: 235
+    files: 24
+  Yaml:
+    code: 101
+    comments: 0
+    blanks: 1
+    files: 1
+  Css:
+    code: 24
+    comments: 0
+    blanks: 7
+    files: 1
+  Json:
+    code: 8
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 5398
+    blanks: 2475
+    files: 105
+  Text:
+    code: 0
+    comments: 611
+    blanks: 120
+    files: 401
+  XSL:
+    code: 0
+    comments: 0
+    blanks: 0
+    files: 2
+  Xml:
+    code: 0
+    comments: 0
+    blanks: 0
+    files: 13
+total:
+  code: 44149
+  comments: 20799
+  blanks: 15325
+  files: 1625
+---
+
+---
